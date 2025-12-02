@@ -9,10 +9,10 @@ object DatabaseFactory {
 
     fun init(){
         val config = HikariConfig().apply {
-            jdbcUrl =  System.getenv("DB_URL")
-            driverClassName = System.getenv("DB_DRIVER")
-            username = System.getenv("DB_USERNAME")
-            password = System.getenv("DB_PASSWORD")
+            //esto debe cambiarse dependiendo el usuario que este haciendo uso de la API
+            jdbcUrl = "jdbc:postgresql://localhost:5432/musicdb"
+            username = "postgres"
+            password = "Lsprz3981###"
             maximumPoolSize = 10
             isAutoCommit = false
             transactionIsolation = "TRANSACTION_REPEATABLE_READ"
