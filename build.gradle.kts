@@ -24,6 +24,10 @@ dependencies {
 
     implementation("ch.qos.logback:logback-classic:1.4.14")
     implementation("org.slf4j:slf4j-api:2.0.9")
+    implementation("org.jetbrains.exposed:exposed-java-time:0.46.0")
+    implementation("org.jetbrains.exposed:exposed-core:0.46.0")
+    implementation("org.jetbrains.exposed:exposed-dao:0.46.0")
+    implementation("org.jetbrains.exposed:exposed-jdbc:0.46.0")
 
     implementation("com.zaxxer:HikariCP:5.1.0")
 
