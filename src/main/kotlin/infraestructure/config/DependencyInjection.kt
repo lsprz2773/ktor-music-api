@@ -18,7 +18,6 @@ object DependencyInjection {
     private val albumRepository: AlbumRepository = PGAlbumRepository()
     private val trackRepository: TrackRepository = PGTrackRepository()
 
-    // Use Cases (Domain Services)
     val artistUseCases: ArtistUseCases = ArtistService(artistRepository)
     val albumUseCases: AlbumUseCases = AlbumService(artistRepository, albumRepository)
     val trackUseCases: TrackUseCases = TrackService(trackRepository, albumRepository)
